@@ -1,10 +1,10 @@
-# coding 
+```# coding 
 $ rails g scaffold product name description:text price:decimal{5-2}
 $ rails g model cart 
 $ rails g controller cart show 
 $ rails g model orderable product:belongs_to cart:belongs_to quantity:integer
 $ rails db:migrate 
-
+```
 
 
 # README
